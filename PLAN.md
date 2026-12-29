@@ -74,6 +74,7 @@ Aturan arah impor: `game/` dan `studio-*/` boleh mengimpor dari `shared/`.
 |---|---|---|---|---|
 | 000 | 2026-12-29 | A0 | Analisa kode lama dan penyusunan rencana | history-update/000-analisa-awal.md |
 | 001 | 2026-12-29 | T0.1 | Keempat file dibuka di HP; console belum dicek | history-update/001-T0.1-struktur-folder.md |
+| 002 | 2026-12-29 | T1.1 | Build sukses; 8 halaman merespons HTTP 200 lewat dev server port 3000 | history-update/002-T1.1-pasang-vite.md |
 
 ---
 
@@ -136,13 +137,15 @@ Semua memakai Three.js r128 lewat CDN.
 - Selesai kalau: keempatnya terbuka lewat server lokal tanpa error baru di console.
 
 #### [ ] T0.2 Catat angka awal
+- Ditunda: pengguna hanya memakai HP; pengukuran perlu perangkat dan alat ukur yang sesuai.
 - Langkah: muat map yang paling berat. Catat FPS, `renderer.info.render.calls`, `renderer.info.render.triangles`, perangkat, dan posisi kamera.
 - Selesai kalau: angka PC dan HP tertulis di history-update.
 
 ### Tahap 1 — Fondasi
 
-#### [ ] T1.1 Pasang Vite
+#### [x] T1.1 Pasang Vite
 - Langkah: `package.json` di root; Vite dengan 4 halaman (game, studio-map, studio-karakter, studio-monster) di satu server, supaya datanya bisa dibagi.
+- `npm run build` sukses. Semua halaman baru dan file lama merespons HTTP 200 lewat `npm run dev` pada port 3000. Detail: history-update/002-T1.1-pasang-vite.md
 - Selesai kalau: `npm run dev` membuka keempat halaman kosong, `npm run build` sukses.
 
 #### [ ] T1.2 Pasang Three.js terbaru
